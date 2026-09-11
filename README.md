@@ -19,7 +19,7 @@ I'm a Systems Analysis and Development (ADS) student at FATEC, and outside of cl
 ## 🛠️ Tech I use
 
 <div align="center">
-<img src="https://skillicons.dev/icons?i=java,c++,cs,js,ts,py,nodejs,express,postgres,mysql,git,github&theme=dark" />
+<img src="https://skillicons.dev/icons?i=java,cs,js,ts,py,nodejs,express,postgres,mysql,git,github&theme=dark" />
 </div>
 
 ## 📦 Some things I've shipped
