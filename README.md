@@ -1,51 +1,79 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Gabriel%20Oliveira&fontSize=42&fontColor=ffffff&animation=fadeIn" width="100%"/>
+# Hi, I'm Gabriel 👋
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=Backend+%26+Web+Dev+Student;ADS+%40+FATEC;Building+FreelaHub+%F0%9F%9A%80;Learning+something+new+every+week" alt="Typing SVG" />
-</a>
+### Systems Analysis and Development (ADS) Student at FATEC
 
-</div>
-
-## 👋 Who I am
-
-I'm a Systems Analysis and Development (ADS) student at FATEC, and outside of class I spend most of my time building small backend and web projects — games, tools, whatever I get curious about that week. I care more about understanding how things work under the hood than just getting something to run.
-
-## 🚀 What I'm building
-
-**FreelaHub** — a freelance platform with a twist: instead of a plain "in progress / done" status, freelancers set milestones and clients get notified (with a rough timeline estimate) as each one is hit. Still at the concept/prototype stage, being built with Node.js, TypeScript, Express, Prisma and PostgreSQL — the project I'm most excited about right now.
-
-## 🛠️ Tech I use
-
-<div align="center">
-<img src="https://skillicons.dev/icons?i=java,cs,js,ts,py,nodejs,express,postgres,mysql,git,github&theme=dark" />
-</div>
-
-## 📦 Some things I've shipped
-
-<div align="center">
-
-[![conversor-texto-voz](https://github-readme-stats.vercel.app/api/pin/?username=gabrielfoliveiram&repo=conversor-texto-voz&theme=tokyonight)](https://github.com/gabrielfoliveiram/conversor-texto-voz)
-[![qrcode-generator](https://github-readme-stats.vercel.app/api/pin/?username=gabrielfoliveiram&repo=qrcode-generator&theme=tokyonight)](https://github.com/gabrielfoliveiram/qrcode-generator)
+Focused on **backend** and **web development**, always building and learning something new.
 
 </div>
 
-Nothing huge yet, but each one taught me something I didn't know going in.
+<br>
 
-## 📊 GitHub stats
+## 👨‍💻 About me
 
-<div align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=gabrielfoliveiram&show_icons=true&theme=tokyonight&hide_border=true" height="165"/>
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=gabrielfoliveiram&theme=tokyonight&hide_border=true" height="165"/>
-</div>
+- 🎓 Studying **Systems Analysis and Development (ADS) at FATEC**
+- 💻 Interested in **Backend, Web Development, and Software Engineering**
+- 🌱 Deepening my knowledge in **Java, C#, JavaScript, SQL, and Data Structures**
+- 🎮 I enjoy building **games, websites, and backend systems**
+- 🔨 Building academic and personal projects to put what I learn into practice
+- 📚 Always learning and looking for new challenges
 
-## 🔗 Find me
+<br>
+
+## 🛠️ Stack
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gabrielfoliveiram)
+![Java](https://img.shields.io/badge/-Java-007396?style=for-the-badge&logo=openjdk&logoColor=white)
+![C#](https://img.shields.io/badge/-C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
+![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/-Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/-C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![SQL](https://img.shields.io/badge/-SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Git](https://img.shields.io/badge/-Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" width="100%"/>
+<br>
+
+## 📌 Featured Projects
+
+| Project | Description |
+|---|---|
+| 🔊 [conversor-texto-voz](https://github.com/gabrielfoliveiram/conversor-texto-voz) | Text-to-speech converter built with Python using gTTS, generating MP3 files |
+| 📱 [qrcode-generator](https://github.com/gabrielfoliveiram/qrcode-generator) | Simple QR Code generator built with Python |
+| 🎮 [rpg-simulation](https://github.com/gabrielfoliveiram/RPG-Simulation) | Simple RPG built with C++ |
+> 🚧 New projects in the works — more coming soon!
+
+<br>
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=gabrielfoliveiram&show_icons=true&theme=radical&hide_border=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=gabrielfoliveiram&layout=compact&theme=radical&hide_border=true)
+
+</div>
+
+<br>
+
+## 🤝 Connect with me
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gabrielfoliveiram/)
+[![Email](https://img.shields.io/badge/-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gabrielf.oliveiram@gmail.com)
+
+</div>
+
+<br>
+
+<div align="center">
+
+⭐ Feel free to explore my repositories and follow my journey as a developer.
+
+</div>
