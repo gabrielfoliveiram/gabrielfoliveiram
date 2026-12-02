@@ -13,6 +13,8 @@ Focused on **backend** and **web development**, always building and learning som
 ## 👨‍💻 About me
 
 - 🎓 Studying **Systems Analysis and Development (ADS) at FATEC**
+- 🕹️ Background in **Digital Games** (FATEC São Caetano do Sul)
+- 💼 Intern at **B2V Crypto**, working with financial operations and reconciliation
 - 💻 Interested in **Backend, Web Development, and Software Engineering**
 - 🌱 Deepening my knowledge in **Java, C#, JavaScript, SQL, and Data Structures**
 - 🎮 I enjoy building **games, websites, and backend systems**
@@ -45,7 +47,8 @@ Focused on **backend** and **web development**, always building and learning som
 |---|---|
 | 🔊 [conversor-texto-voz](https://github.com/gabrielfoliveiram/conversor-texto-voz) | Text-to-speech converter built with Python using gTTS, generating MP3 files |
 | 📱 [qrcode-generator](https://github.com/gabrielfoliveiram/qrcode-generator) | Simple QR Code generator built with Python |
-| 🎮 [rpg-simulation](https://github.com/gabrielfoliveiram/RPG-Simulation) | Simple RPG built with C++ |
+| 🎮 [rpg-simulation](https://github.com/gabrielfoliveiram/RPG-Simulation) | Turn-based RPG combat simulator built with C++ |
+
 > 🚧 New projects in the works — more coming soon!
 
 <br>
